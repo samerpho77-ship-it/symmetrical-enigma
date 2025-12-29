@@ -1,0 +1,160 @@
+      {
+  "projectName": "TasawoqMobaily",
+  "description": "تطبيق تسوق موبايلات يربط الزبون مع صاحب المكتب",
+  "screens": [
+    {
+      "screenName": "SplashScreen",
+      "backgroundColor": "#1E88E5",
+      "components": [
+        {
+          "type": "Image",
+          "name": "LogoImage",
+          "source": "shopping_cart_mobile.png"
+        },
+        {
+          "type": "Label",
+          "name": "AppTitle",
+          "text": "تسوق موبايلي",
+          "fontSize": 26,
+          "textColor": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "screenName": "LanguageScreen",
+      "components": [
+        { "type": "Button", "name": "ArabicBtn", "text": "العربية" },
+        { "type": "Button", "name": "KurdishBtn", "text": "الكوردية" },
+        { "type": "Button", "name": "EnglishBtn", "text": "English" }
+      ]
+    },
+    {
+      "screenName": "UserTypeScreen",
+      "components": [
+        { "type": "Button", "name": "CustomerBtn", "text": "زبون" },
+        { "type": "Button", "name": "OfficeOwnerBtn", "text": "صاحب مكتب" }
+      ]
+    },
+    {
+      "screenName": "CustomerHome",
+      "components": [
+        {
+          "type": "TextInput",
+          "name": "SearchInput",
+          "placeholder": "ابحث عن منتج"
+        },
+        {
+          "type": "ListViewer",
+          "name": "ProductsList"
+        },
+        {
+          "type": "Button",
+          "name": "CartBtn",
+          "text": "🛒 سلة التسوق"
+        }
+      ]
+    },
+    {
+      "screenName": "CartScreen",
+      "components": [
+        {
+          "type": "ListViewer",
+          "name": "CartList"
+        },
+        {
+          "type": "Label",
+          "name": "TotalPrice",
+          "text": "المجموع: 0"
+        },
+        {
+          "type": "Button",
+          "name": "ConfirmOrderBtn",
+          "text": "تأكيد الشراء"
+        }
+      ]
+    },
+    {
+      "screenName": "OfficeOwnerHome",
+      "components": [
+        {
+          "type": "TextInput",
+          "name": "FullName",
+          "placeholder": "الاسم الثلاثي"
+        },
+        {
+          "type": "TextInput",
+          "name": "OfficeName",
+          "placeholder": "اسم المكتب"
+        },
+        {
+          "type": "TextInput",
+          "name": "PhoneNumber",
+          "placeholder": "رقم الهاتف"
+        },
+        {
+          "type": "Dropdown",
+          "name": "Currency",
+          "options": ["دولار", "عراقي"]
+        },
+        {
+          "type": "Switch",
+          "name": "Delivery",
+          "text": "التوصيل متاح"
+        },
+        {
+          "type": "ListViewer",
+          "name": "OfficeProducts"
+        },
+        {
+          "type": "Button",
+          "name": "AddProductBtn",
+          "text": "إضافة منتج"
+        }
+      ]
+    },
+    {
+      "screenName": "AddProduct",
+      "components": [
+        {
+          "type": "TextInput",
+          "name": "ProductName",
+          "placeholder": "اسم المنتج"
+        },
+        {
+          "type": "TextInput",
+          "name": "ProductPrice",
+          "placeholder": "السعر"
+        },
+        {
+          "type": "ImagePicker",
+          "name": "ProductImage"
+        },
+        {
+          "type": "TextInput",
+          "name": "Notes",
+          "placeholder": "ملاحظات"
+        },
+        {
+          "type": "Button",
+          "name": "SaveProductBtn",
+          "text": "حفظ المنتج"
+        }
+      ]
+    },
+    {
+      "screenName": "Settings",
+      "components": [
+        {
+          "type": "Switch",
+          "name": "DarkMode",
+          "text": "الوضع الليلي"
+        },
+        {
+          "type": "Button",
+          "name": "LogoutBtn",
+          "text": "تسجيل الخروج"
+        }
+      ]
+    }
+  ]
+}
